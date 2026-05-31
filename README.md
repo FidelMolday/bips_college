@@ -1,4 +1,8 @@
-# Welcome to your Lovable project
+# BIPS Technical College
+
+🌐 **Live Site**: [bipstechnicalcollege.co.ke](https://www.bipstechnicalcollege.co.ke/)
+
+A Lovable project for BIPS Technical College.
 
 ## Project info
 
